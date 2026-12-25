@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">Macro Harler</string>
+    <string name="accessibility_service_label">Macro Harler Otomasyon Servisi</string>
+    <string name="accessibility_service_description">Metin2 makro akışlarını çalıştırmak için ekrana dokunma sinyalleri gönderir ve pencere olaylarını dinler. Tüm betikler ScriptPolicyGuard koruması altındadır.</string>
+    <string name="notification_channel_name">Macro Harler Çalışma Zamanı</string>
+    <string name="notification_channel_desc">Aktif makroların ve etkinlik zamanlayıcısının arka planda kesintisiz çalışmasını sağlar.</string>
+    <string name="notification_running_title">Macro Harler Aktif</string>
+    <string name="notification_idle_text">Olay kuyruğu ve etkinlik zamanlayıcısı dinlemede</string>
+    <string name="nav_dashboard">Panel</string>
+    <string name="nav_ai">AI Sihirbaz</string>
+    <string name="nav_studio">Stüdyo</string>
+    <string name="nav_vision">Görsel Lab</string>
+    <string name="nav_system">Sistem</string>
+    <string name="error_no_accessibility">Erişilebilirlik servisi kapalı. Otomasyon için Sistem sekmesinden açın.</string>
+    <string name="error_rate_limit">RATE_LIMIT: Saniyede 180 aksiyon sınırı aşıldı.</string>
+    <string name="action_run">Çalıştır</string>
+    <string name="action_stop">Durdur</string>
+    <string name="action_save">Kaydet</string>
+</resources>

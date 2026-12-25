@@ -1,0 +1,6 @@
+{
+  "name": "Macro Harler",
+  "description": "Metin2 için LuaJ 3.0.1 sandbox motoru, görüntü işleme, OCR, AccessibilityService otomasyonu ve çoklu model kota rotasyonlu Gemini AI sihirbazı.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
